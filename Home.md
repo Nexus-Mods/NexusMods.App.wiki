@@ -6,12 +6,7 @@ This is the home for all of the Nexus Mods App's documentation, both for users a
 
 ### 17.2 release
 
-* Bug fixes for erroneously backing up game folder (add details we discussed or link to the details once we post them on Discord)
-* App now detects if your game folder is not vanilla and gives you the option to clean it.
-*Downloads page placeholder - this isn't ready yet, but clicking the button in the bottom left will now open the downloads area with placeholder text, with full functionality coming soon.
-*Library improvements - new Collection column showing you what collections your mod is installed into, with an icon that show if the collection is installed or in progress.
-* Added Kebab menus in Loadout and installed collection pages (view mod files, uninstall, visit mod page)
-* Performance Improvements when Applying mods
+TBC
 
 You can find the full details of the most recent release [here](https://github.com/Nexus-Mods/NexusMods.App/releases). 
 
