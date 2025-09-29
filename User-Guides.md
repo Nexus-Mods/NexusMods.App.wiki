@@ -1,5 +1,3 @@
-# User Guides
-
 Please be aware of the following points before using the app. If you skip over this information as it may negatively impact your experience.
 
 * This is alpha software, meaning it's still very early in development and may have bugs or issues that could break your mod setup. We've done our best to patch up any major problems, but there will always be a few "gotchas" we haven't accounted for.
