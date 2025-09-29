@@ -24,3 +24,4 @@ The migrated documentation hasn't yet been checked for quality and/or relevance.
 ## Next Steps
 
 * Migrate any relevant pages from the last remaining knowledge base at [wiki.nexusmods.com](https://nexus-mods.github.io/NexusMods.App/)
+* You can see what else we're working on next [here](https://github.com/orgs/Nexus-Mods/projects/7/views/1?sliceBy%5Bvalue%5D=Sprint+2)
